@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": ["vite/client"],
+    "paths": {
+      "url-filter-state": ["../src/index.ts"],
+      "url-filter-state/react": ["../src/react.ts"]
+    }
+  },
+  "include": ["src"]
+}
