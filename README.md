@@ -24,6 +24,8 @@ products.parse('?q=lamp&page=abc&utm_source=mail');
 // → { q: 'lamp', tag: [], sort: 'name', page: 1 }   (bad page repaired, q kept)
 ```
 
+<a href="https://afshinhaghighat.github.io/url-filter-state/"><img src="docs/assets/demo-catalogue.png" alt="The url-filter-state demo: a catalogue filtered by search, two categories and price, with the live URL and the browser history stack beside it" width="100%"></a>
+
 ## Why
 
 Most list pages keep filters in component state. You lose them on reload, you can't share them, and Back leaves the
@@ -276,6 +278,8 @@ feature:
 2. The three history modes and the pagination reset.
 3. A URL playground: paste any query string and watch it parse, repair and canonicalize.
 4. Two independent lists sharing one URL with prefixes, on a memory adapter, with a custom date serializer.
+
+<img src="docs/assets/demo-playground.png" alt="The URL playground: a messy query string parsed into typed state, with rejected values highlighted and the canonical URL below" width="100%">
 
 Run it locally:
 
