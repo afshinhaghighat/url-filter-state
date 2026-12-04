@@ -1,9 +1,9 @@
 # url-filter-state
 
-[![npm](https://img.shields.io/npm/v/url-filter-state?color=c8553d)](https://www.npmjs.com/package/url-filter-state)
 [![CI](https://github.com/afshinhaghighat/url-filter-state/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/url-filter-state/actions/workflows/ci.yml)
-[![bundle size](https://img.shields.io/bundlejs/size/url-filter-state)](https://bundlejs.com/?q=url-filter-state)
-[![license](https://img.shields.io/npm/l/url-filter-state)](LICENSE)
+[![Pages](https://github.com/afshinhaghighat/url-filter-state/actions/workflows/pages.yml/badge.svg)](https://afshinhaghighat.github.io/url-filter-state/)
+[![license](https://img.shields.io/github/license/afshinhaghighat/url-filter-state?color=c8553d)](LICENSE)
+[![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6)](src/index.ts)
 
 **Type-safe, shareable list state in the URL.** Search, filters, sort and pagination live in the query string as
 typed, validated state, described by a Zod schema. Copy the link and anyone sees the same view. Press Back and you get
