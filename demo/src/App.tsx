@@ -6,7 +6,7 @@ import { Shop } from './Shop';
 
 const REPO = 'https://github.com/afshinhaghighat/url-filter-state';
 const DOCS = `${REPO}/blob/main/docs/reference.md`;
-const NPM = 'https://www.npmjs.com/package/url-filter-state';
+const CHANGELOG = `${REPO}/blob/main/CHANGELOG.md`;
 
 function InstallPill() {
   const [copied, setCopied] = useState(false);
@@ -100,7 +100,7 @@ export function App() {
           </nav>
           <div className="topbar-links">
             <a href={DOCS}>Docs</a>
-            <a href={NPM}>npm</a>
+            <a href={CHANGELOG}>Changelog</a>
             <a className="btn small" href={REPO}>
               GitHub
             </a>
