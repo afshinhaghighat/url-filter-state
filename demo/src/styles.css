@@ -25,6 +25,8 @@
   --warn-line: #facc15;
   --warn-soft: #fef9c3;
   --star: #eab308;
+  --code-bg: #0b1b2b;
+  --code-ink: #e6f1fa;
   --shadow: 0 1px 0 rgba(11, 27, 43, 0.04), 0 8px 24px -12px rgba(3, 105, 161, 0.22);
   --radius: 14px;
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -58,6 +60,8 @@
     --warn-line: #a16207;
     --warn-soft: #2f2a08;
     --star: #facc15;
+    --code-bg: #030b14;
+    --code-ink: #dbeaf6;
     --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 10px 30px -14px rgba(0, 0, 0, 0.7);
     color-scheme: dark;
   }
@@ -131,7 +135,7 @@ button:disabled { cursor: not-allowed; opacity: 0.45; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 .install {
   display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 14px;
-  background: var(--ink); color: var(--bg); border: 0; border-radius: 10px; padding: 10px 14px;
+  background: var(--code-bg); color: var(--code-ink); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px;
 }
 .install .prompt { color: var(--lime-bright); }
 .install-copy { display: inline-flex; align-items: center; font-size: 12px; opacity: 0.7; margin-left: 4px; min-width: 15px; }
@@ -354,7 +358,7 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600
 /* Get started */
 .start-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 14px; align-items: start; }
 @media (max-width: 900px) { .start-grid { grid-template-columns: minmax(0, 1fr); } }
-.code { margin: 0; padding: 20px; font-size: 13px; background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.code { margin: 0; padding: 20px; font-size: 13px; background: var(--code-bg); color: var(--code-ink); border-color: var(--line); }
 .start-side { display: flex; flex-direction: column; gap: 12px; }
 .start-side .install { justify-content: space-between; }
 .link-card { display: block; padding: 16px 18px; text-decoration: none; color: var(--ink); transition: transform 0.12s ease, border-color 0.12s ease; }
