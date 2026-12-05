@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/afshinhaghighat/url-filter-state/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/url-filter-state/actions/workflows/ci.yml)
 [![Pages](https://github.com/afshinhaghighat/url-filter-state/actions/workflows/pages.yml/badge.svg)](https://afshinhaghighat.github.io/url-filter-state/)
-[![license](https://img.shields.io/github/license/afshinhaghighat/url-filter-state?color=c8553d)](LICENSE)
+[![license](https://img.shields.io/github/license/afshinhaghighat/url-filter-state?color=0284c7)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6)](src/index.ts)
 
 **Type-safe, shareable list state in the URL.** Search, filters, sort and pagination live in the query string as
