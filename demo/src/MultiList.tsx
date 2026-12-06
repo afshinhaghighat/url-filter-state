@@ -2,7 +2,7 @@ import { useMemo, useState, useSyncExternalStore } from 'react';
 import { createUrlState, memoryHistoryAdapter } from 'url-filter-state';
 import { useUrlState } from 'url-filter-state/react';
 import { z } from 'zod';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
 const isoDay = (d: Date | undefined) => (d ? d.toISOString().slice(0, 10) : undefined);
 
@@ -45,13 +45,13 @@ function Pager({ page, count, onPage }: { page: number; count: number; onPage: (
   return (
     <div className="mini-pager">
       <button className="icon-btn" disabled={page <= 1} onClick={() => onPage(page - 1)} aria-label="Previous page">
-        ‹
+        <ChevronLeft size={16} aria-hidden />
       </button>
       <span>
         {Math.min(page, count)} / {count}
       </span>
       <button className="icon-btn" disabled={page >= count} onClick={() => onPage(page + 1)} aria-label="Next page">
-        ›
+        <ChevronRight size={16} aria-hidden />
       </button>
     </div>
   );

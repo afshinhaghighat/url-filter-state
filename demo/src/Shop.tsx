@@ -1,7 +1,7 @@
 import { useMemo, useState, useSyncExternalStore } from 'react';
 import { useUrlState } from 'url-filter-state/react';
 import { CATEGORIES, MATERIAL_TINT, PRODUCTS, type Category, type Product } from './data';
-import { ArrowLeft, ArrowRight, Search } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, ChevronLeft, ChevronRight, Search } from 'lucide-react';
 import { CategoryIcon, CopyIcon } from './Icons';
 import { PAGE_SIZE, productList } from './state';
 import { timeline, timelineAdapter } from './timeline';
@@ -204,7 +204,7 @@ export function Shop() {
                 onClick={() => set({ dir: state.dir === 'asc' ? 'desc' : 'asc' })}
                 aria-label={`Direction: ${state.dir}`}
               >
-                {state.dir === 'asc' ? '↑' : '↓'}
+                {state.dir === 'asc' ? <ArrowUp size={16} aria-hidden /> : <ArrowDown size={16} aria-hidden />}
               </button>
             </div>
           </div>
@@ -279,7 +279,7 @@ export function Shop() {
                 if (state.page > 1) set({ page: state.page - 1 });
               }}
             >
-              ‹
+              <ChevronLeft size={16} aria-hidden />
             </a>
             {Array.from({ length: pageCount }, (_, i) => i + 1).map((n) => (
               <a
@@ -302,7 +302,7 @@ export function Shop() {
                 if (state.page < pageCount) set({ page: state.page + 1 });
               }}
             >
-              ›
+              <ChevronRight size={16} aria-hidden />
             </a>
           </nav>
           <small className="hint center">
