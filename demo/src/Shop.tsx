@@ -1,6 +1,7 @@
 import { useMemo, useState, useSyncExternalStore } from 'react';
 import { useUrlState } from 'url-filter-state/react';
 import { CATEGORIES, MATERIAL_TINT, PRODUCTS, type Category, type Product } from './data';
+import { ArrowLeft, ArrowRight, Search } from 'lucide-react';
 import { CategoryIcon, CopyIcon } from './Icons';
 import { PAGE_SIZE, productList } from './state';
 import { timeline, timelineAdapter } from './timeline';
@@ -104,10 +105,10 @@ export function Shop() {
         </div>
         <div className="nav-buttons">
           <button className="icon-btn" disabled={!canBack} onClick={() => window.history.back()} aria-label="Back">
-            ←
+            <ArrowLeft size={16} aria-hidden />
           </button>
           <button className="icon-btn" disabled={!canForward} onClick={() => window.history.forward()} aria-label="Forward">
-            →
+            <ArrowRight size={16} aria-hidden />
           </button>
         </div>
         <code className="address" data-testid="address">
@@ -147,10 +148,7 @@ export function Shop() {
           <label className="field">
             <span className="label">Search</span>
             <div className="search">
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
-                <circle cx="11" cy="11" r="7" />
-                <path d="m20 20-3.5-3.5" />
-              </svg>
+              <Search size={16} strokeWidth={2.2} aria-hidden />
               <input
                 type="search"
                 placeholder="oak, lamp, nordic…"

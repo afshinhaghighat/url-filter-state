@@ -2,6 +2,7 @@ import { useMemo, useState, useSyncExternalStore } from 'react';
 import { createUrlState, memoryHistoryAdapter } from 'url-filter-state';
 import { useUrlState } from 'url-filter-state/react';
 import { z } from 'zod';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 
 const isoDay = (d: Date | undefined) => (d ? d.toISOString().slice(0, 10) : undefined);
 
@@ -84,7 +85,7 @@ export function MultiList() {
       <div className="addressbar mini">
         <div className="nav-buttons">
           <button className="icon-btn" disabled={history.index === 0} onClick={() => history.back()} aria-label="Back">
-            ←
+            <ArrowLeft size={16} aria-hidden />
           </button>
           <button
             className="icon-btn"
@@ -92,7 +93,7 @@ export function MultiList() {
             onClick={() => history.forward()}
             aria-label="Forward"
           >
-            →
+            <ArrowRight size={16} aria-hidden />
           </button>
         </div>
         <code className="address">
