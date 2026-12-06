@@ -1,3 +1,4 @@
+import { Copy } from 'lucide-react';
 import type { Category } from './data';
 
 const common = { fill: 'none', stroke: 'currentColor', strokeWidth: 2.2, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
@@ -49,10 +50,5 @@ export function Logo({ size = 28 }: { size?: number }) {
 }
 
 export function CopyIcon() {
-  return (
-    <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" {...common} strokeWidth={2}>
-      <rect x="9" y="9" width="12" height="12" rx="2" />
-      <path d="M5 15V5a2 2 0 0 1 2-2h10" />
-    </svg>
-  );
+  return <Copy size={15} strokeWidth={2} aria-hidden />;
 }
