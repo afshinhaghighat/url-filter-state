@@ -326,6 +326,10 @@ CI runs all of these on every push.
   their own draft.
 - URL length limits still apply (~2,000 characters is a safe budget for sharing).
 
+## Credits
+
+The demo's icons come from [Lucide](https://lucide.dev) (ISC).
+
 ## License
 
 [MIT](LICENSE) © [Afshin Haghighatnia](https://afshin.dev)

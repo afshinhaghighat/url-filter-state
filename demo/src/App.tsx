@@ -243,7 +243,7 @@ export function App() {
             <Logo size={20} /> url-filter-state · MIT
           </span>
           <span>
-            Built by <a href="https://afshin.dev">Afshin Haghighatnia</a>
+            Built by <a href="https://afshin.dev">Afshin Haghighatnia</a> · Icons by <a href="https://lucide.dev">Lucide</a>
           </span>
         </div>
       </footer>
