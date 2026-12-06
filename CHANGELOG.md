@@ -3,6 +3,12 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Demo: refreshed color palette and typography.
+
 ## [1.0.0] - 2026-12-03
 
 ### Added
@@ -19,4 +25,5 @@ All notable changes to this project are documented here. The format follows
   real links.
 - Live demo, API reference, router adapter recipes, install smoke test and browser acceptance tests.
 
+[Unreleased]: https://github.com/afshinhaghighat/url-filter-state/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/afshinhaghighat/url-filter-state/releases/tag/v1.0.0

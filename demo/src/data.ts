@@ -42,16 +42,16 @@ export const PRODUCTS: Product[] = Array.from({ length: 72 }, (_, i) => {
   };
 });
 
-/** Warm tints per material for the product thumbnails. */
+/** Cool tints per material for the product thumbnails. */
 export const MATERIAL_TINT: Record<string, string> = {
-  Oak: '#c99a5b',
-  Walnut: '#7b5135',
-  Pine: '#d9b77e',
-  Birch: '#e3cf9f',
-  Steel: '#8e9aa6',
-  Brass: '#c7a03f',
-  Rattan: '#b98b4e',
-  Marble: '#b9b4ad',
-  Ash: '#bfae8d',
-  Cherry: '#9c4a34',
+  Oak: '#0ea5e9',
+  Walnut: '#0369a1',
+  Pine: '#65a30d',
+  Birch: '#84cc16',
+  Steel: '#64748b',
+  Brass: '#eab308',
+  Rattan: '#14b8a6',
+  Marble: '#94a3b8',
+  Ash: '#22d3ee',
+  Cherry: '#6366f1',
 };
