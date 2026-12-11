@@ -1,6 +1,6 @@
 {
   "name": "url-filter-state",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Type-safe, shareable list state (search, filters, sort, pagination) in the URL. Zod schemas, canonical query strings, and history that behaves: replace while typing, push on commit, back/forward restore.",
   "keywords": [
     "url",
